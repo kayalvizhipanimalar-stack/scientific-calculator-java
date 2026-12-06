@@ -7,3 +7,8 @@ Supports +, -, *, / and square root.
 javac Calculator.java
 java Calculator
 ```
+**Intern ID:** CIS757
+
+**Name:** Kayalvizhi K
+
+**Internship:** Java Programming, CodTech IT Solutions
